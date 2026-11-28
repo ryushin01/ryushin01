@@ -3,7 +3,7 @@
 프론트엔드 디벨로퍼입니다. 웹 표준을 지키는 것과 유저 친화적 인터페이스 구현, 그리고 알고리즘 분석을 좋아합니다.
 
 🔗 [포트폴리오](https://www.ryushin0.co.kr/) · [리멤버](https://connect.rememberapp.co.kr/profile/3115807)
-<br></br>
+
 ## 기술 스택
 
 ![HTML, CSS, JavaScript, TypeScript, Dart, React, Next.js, Vue.js, Nuxt, Quasar, Svelte, SolidJS, Angular, React Native, Expo, Electron, Flutter, React Router, Supabase, JWT, RxJS, TanStack, TanStack Query, tRPC, Apollo GraphQL, SWR, React Hook Form, Axios, Socket.IO, Zero, Redux, Zustand, Jotai, MobX, Valtio, Pinia, Zod, Lodash, date-fns, Faker.js, RSS, Stripe, Tailwind CSS, UnoCSS, Sass, styled-components, Emotion, vanilla-extract, StyleX, Panda CSS, Bulma, shadcn/ui, Radix UI, Chakra UI, Ant Design, Tamagui, ECharts, D3, MapLibre GL, three.js, Babylon.js, React Flow, Swiper, GSAP, Motion, Rive, WebGL, Vitest, Jest, Testing Library, Playwright, Cypress, MSW, axe, Storybook, Histoire, ESLint, Prettier, Biome, Stylelint, Sentry, Lighthouse, Vite, Babel, PWA, sharp, Nx, Turborepo, npm, pnpm, Yarn, Bun, Git, GitHub Actions, Vercel, Netlify, Cloudflare, Claude, Codex, Grok](docs/images/tech-stack.svg)
@@ -20,14 +20,14 @@
 | 문서·품질 | Storybook, Histoire, ESLint, eslint-plugin-jsx-a11y, eslint-plugin-vuejs-accessibility, eslint-plugin-solid, angular-eslint, Prettier, Biome, Stylelint, oxlint, Steiger, html-validate, JSON-LD(schema.org), husky, lint-staged, Sentry, web-vitals, PostHog, Vercel Speed Insights, Lighthouse, Lighthouse CI, size-limit, Dependabot |
 | 빌드·도구 | Vite, Lightning CSS, Babel, Angular CLI, Service Worker(PWA, Web Push), Web Worker, Compression Streams API, Web Locks API, Turbopack, React Compiler, sharp, glTF Transform(meshopt), exifr, image-size, ThumbHash, subset-font(HarfBuzz), fontTools, Nx, Turborepo, npm, pnpm, Yarn, Bun, EAS Build, Git, GitHub Actions, GitHub Pages, Vercel, Netlify, Cloudflare Workers |
 | 협업·AI | Jira, Confluence, CodeRabbit, Claude Code, Codex, Grok, Claude API, AI SDK |
-<br></br>
+
 ## 관심사
 
 - **웹 표준과 접근성:** HTML Living Standard, WAI-ARIA, KWCAG 2.2
 - **검증:** 단위 테스트, 스토리 테스트, 프로덕션 빌드 기준 E2E, 코드 단계 접근성 린트
 - **운영 품질:** 번들 크기·Lighthouse 점수 예산(size-limit, Lighthouse CI), 실사용자 오류·성능 모니터링(Sentry, web-vitals)
 - **구조:** Feature-Sliced Design
-<br></br>
+
 ## 프로젝트
 
 <!-- 프로젝트 이름 뒤의 버전 "(v1.2.3)"은 GitHub Actions(.github/workflows/versions.yml)가 30분마다 각 저장소의 package.json·릴리스에서 읽어 고칩니다. 새 줄은 이름만 적어도 되고, 버전을 손으로 고치지 않아도 됩니다. -->
@@ -61,7 +61,7 @@
 | 23 | <img src="docs/images/projects/Unravel-Monorepo.png" width="20" height="20" alt="" align="absmiddle">&nbsp;[Unravel-Monorepo](https://github.com/ryushin01/Unravel-Monorepo) (v1.6.2) | 엉킨 실타래 같은 알고리즘 문제를 단계별 텍스트 해설로 한 단계씩 풀어내는 학습·코딩 테스트 서비스: 학습자의 문제 50개(난이도 5단계) 풀이와 단계별·모범 답안 해설, IT 회사의 코딩 테스트 출제·초대·결과, 운영사 백오피스, 브라우저 Web Worker 채점과 다시 채점, 블랙홀 사건의 지평선을 닮은 Event Horizon 구성의 붉은 첫 화면, 해설을 한 단계씩 펼치는 제너레이터, 수식·표·코드 강조를 서버에서 그리는 마크다운 본문(remark·rehype), 문제·릴리스 RSS 피드와 sitemap·robots·JSON-LD | Next.js 16, React 19(Compiler), NestJS 12, Drizzle ORM, PostgreSQL, PGlite, TanStack Query, openapi-fetch, Tiptap, ts-pattern, remark, rehype, Sass, Cinzel, Cormorant Garamond, JetBrains Mono, JWT, Turborepo, Yarn 4, TypeScript 7, Biome, Stylelint, Jest, Playwright, axe, Storybook, FSD(Steiger) | [보기](https://unravel-web-ryushin01.vercel.app/) · [백오피스](https://unravel-admin-ryushin01.vercel.app/) · [Storybook](https://unravel-web-ryushin01.vercel.app/storybook/index.html) · [RSS](https://unravel-web-ryushin01.vercel.app/feed.xml) |
 | 24 | <img src="docs/images/projects/V.png" width="20" height="20" alt="" align="absmiddle">&nbsp;[V](https://github.com/ryushin01/V) (v1.4.4) | 책상·모니터·PC·게임기·의자·TV·오디오·콘센트를 실제 크기로 방에 배치하는 데스크·게이밍 셋업 도구: 흰 역정삼각형 위 V 로고가 커지며 첫 화면이 드러나는 인트로, 실제 모델 180여 종과 모델별 일러스트(검색·접히는 분류·최근 추가한 물건), X·Y축 cm 룰러, 치수와 케이블을 드러내는 X-ray, 스크롤로 완성되는 도면, 겹침과 동선 점검, TV 시청 거리, 전력·멀티탭 구 수·케이블 길이 계산, 키보드만으로 배치, 두 점 사이 거리 재기(줄자, 키보드 십자선), 카탈로그에 없는 내 제품 등록과 파일로 옮기기, 평면도 이미지 축척 맞추기, 서버 없는 공유 링크와 공유 미리보기, 평면도 그림(PNG) 저장, 배치도 복제와 전체 백업·복원, 되돌리기, 런칭을 가정한 1.0.0 고도화(큰 방에서도 끊기지 않는 점검 계산, 같은 배치도를 연 탭끼리 자동 동기화, 홈 화면 설치와 오프라인 편집, CSP 보안 헤더와 해시 파일 1년 캐시, 저장 공간 보호) | Svelte 5(runes mode), SvelteKit, SVG, IndexedDB, BroadcastChannel, Service Worker(PWA), Fontsource, Canvas 2D, Storybook, Playwright, axe, Sentry, Lighthouse CI, size-limit, CodeRabbit, Vitest, Testing Library, ESLint, Prettier, web-vitals, Compression Streams API, subset-font(HarfBuzz), FSD(Steiger) | [보기](https://v-ryushin01.vercel.app/) |
 | 25 | <img src="docs/images/projects/ZERO.png" width="20" height="20" alt="" align="absmiddle">&nbsp;[ZERO](https://github.com/ryushin01/ZERO) (v1.2.3) | Ark의 신과 영웅, 아더 왕·아킬레우스·손오공 같은 전설의 영웅, 메두사·케르베로스 같은 괴물까지 475명을 카드로 모으고, 엑스칼리버·묠니르 같은 신화 무구를 휘둘러 기록을 지우려는 괴물과 태초의 공허에 맞서는 웹 신화 덱빌딩 게임: 성역·신역·아우터 유니버스를 지나는 전장 30곳(Babylon.js 3D 배경)과 이차원의 균열, 틈으로 들어가는 입장 인트로, 장마다 시드로 고르는 보스(히드라·훔바바, 아포피스·야마타노오로치, 영), 이길 때마다 규칙이 하나씩 쌓이는 망각 단계(0~5), 카드에 무구와 탈것·동반자를 끼우는 장착(오딘과 슬레이프니르 같은 결속), 클래스 116종으로 한 기기에서 겨루는 2인 듀얼, Wikimedia Commons의 퍼블릭 도메인 옛 회화·판화·삽화 674점으로 그린 카드·괴물·전장·무구, 관장 영역으로 계산한 카드 효과, 신화 계열 51개의 세력, 공명과 천적, 바로 데려갈 수 있는 히든 캐릭터, 서가 복원·지난 판과 오늘의 신화, 기록 파일 저장·불러오기와 홈 화면 설치, 키보드와 화면 낭독기로 플레이, 카드·무구 수치와 오늘의 신화를 다루는 운영 백오피스 | 순수 JavaScript, WebP, Babylon.js, Vite, Fontsource, Vitest, Storybook, Playwright, axe, ESLint, Prettier, Sentry, web-vitals, Lighthouse CI, size-limit, subset-font(HarfBuzz), fontTools, FSD(Steiger) | [보기](https://zero-ryushin01.vercel.app/) · [백오피스](https://zero-ryushin01.vercel.app/backoffice/) · [Storybook](https://zero-ryushin01.vercel.app/storybook/index.html) |
-<br></br>
+
 ## 출처
 
 기술 스택 그림(`docs/images/tech-stack.svg`)은 아래 아이콘을 한 장으로 모은 것입니다. 로고의 상표권은 각 소유자에게 있습니다. Jotai 아이콘은 공식 로고(유령 이모지)를 보고 단순화해 직접 그렸습니다.
