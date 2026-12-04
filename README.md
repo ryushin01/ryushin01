@@ -87,7 +87,7 @@
 | [StyleX](https://github.com/facebook/stylex) 로고(`packages/docs/public/favicon.svg`) | © Meta Platforms, Inc. and affiliates, MIT | StyleX |
 | [Motion](https://motion.dev/) 로고(사이트 [`favicon.svg`](https://motion.dev/favicon.svg)의 글자 모양) | © Motion B.V. 상표는 Motion의 것이며 기술 표기 목적으로만 사용 | Motion |
 
-프로젝트 표의 아이콘(`docs/images/projects`)은 각 프로젝트의 홈 화면 아이콘을 줄인 것입니다. 바깥 자료로 만든 아이콘은 아래와 같고, 나머지(cERS, EverSync(프로젝트 소유자 제공 로고), GAON, KAO, LuminousKR, Original_Universe, SoG, swordNblade, TheCrimsonArc, ZERO)는 직접 그렸습니다. 이 프로필 저장소(ryushin01)의 아이콘은 RAON-Monorepo의 왕관 아이콘을 줄인 것입니다.
+프로젝트 표의 아이콘(`docs/images/projects`)은 각 프로젝트의 홈 화면 아이콘을 줄인 것입니다. 바깥 자료로 만든 아이콘은 아래와 같고, 나머지(cERS, EverSync, GAON, KAO, LuminousKR, Original_Universe, SoG, swordNblade, TheCrimsonArc, ZERO)는 직접 그렸습니다. 이 프로필 저장소(ryushin01)의 아이콘은 RAON-Monorepo의 왕관 아이콘을 줄인 것입니다.
 
 | 자료 | 저작자·라이선스 | 쓴 곳 |
 |---|---|---|
