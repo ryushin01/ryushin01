@@ -60,6 +60,7 @@ const ALIAS = {
   Cloudflare: "Cloudflare Workers",
   Claude: "Claude Code",
   "Socket.IO": "Socket.IO Client",
+  "three.js": "Three.js",
 };
 
 test("기술 표의 분류 순서", () => {
