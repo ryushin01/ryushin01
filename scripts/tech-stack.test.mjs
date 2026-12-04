@@ -61,6 +61,7 @@ const ALIAS = {
   Claude: "Claude Code",
   "Socket.IO": "Socket.IO Client",
   "three.js": "Three.js",
+  "Redux Saga": "redux-saga",
 };
 
 test("기술 표의 분류 순서", () => {
