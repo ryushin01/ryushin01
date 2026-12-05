@@ -62,6 +62,7 @@ const ALIAS = {
   "Socket.IO": "Socket.IO Client",
   "three.js": "Three.js",
   "Redux Saga": "redux-saga",
+  TensorFlow: "TensorFlow.js",
 };
 
 test("기술 표의 분류 순서", () => {
