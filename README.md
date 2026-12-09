@@ -77,11 +77,11 @@
 
 | 자료 | 저작자·라이선스 | 쓴 곳 |
 |---|---|---|
-| [Skill Icons](https://github.com/tandpfun/skill-icons) | © 2022 tandpfun, MIT | 아이콘 37개와 나머지 63개의 바탕 |
-| [Simple Icons](https://github.com/simple-icons/simple-icons) | Simple Icons 기여자, CC0 1.0(16.38.1·16.39.0) | Quasar, Expo, UnoCSS, vanilla-extract, shadcn/ui, Radix UI, Chakra UI, Ant Design, GSAP, Swiper, React Hook Form, Zod, Axios, Socket.IO, Redux Saga, Supabase, WebGL, TanStack Query, RSS, Stripe, Bulma, PWA, Webpack, React Router, Nx, Turborepo, Cloudflare Pages, Testing Library, MSW, Storybook, Biome, ESLint, Prettier, Stylelint, Sentry, Lighthouse, PostCSS, MobX, tRPC, Apollo GraphQL, SWR, Lodash, date-fns, ECharts, MapLibre GL, Babylon.js, React Flow(xyflow 로고), Rive, Claude 로고 |
+| [Skill Icons](https://github.com/tandpfun/skill-icons) | © 2022 tandpfun, MIT | 아이콘 32개와 나머지 68개의 바탕 |
+| [Simple Icons](https://github.com/simple-icons/simple-icons) | Simple Icons 기여자, CC0 1.0(16.38.1·16.39.0) | Quasar, Expo, UnoCSS, vanilla-extract, shadcn/ui, Radix UI, Chakra UI, Ant Design, GSAP, Swiper, React Hook Form, Zod, Axios, Socket.IO, Redux Saga, Supabase, WebGL, TanStack Query, RSS, Stripe, Bulma, PWA, Webpack, React Router, Turborepo, Cloudflare Pages, Testing Library, MSW, Storybook, Biome, ESLint, Prettier, Stylelint, Sentry, Lighthouse, PostCSS, MobX, tRPC, Apollo GraphQL, SWR, Lodash, date-fns, ECharts, MapLibre GL, Babylon.js, React Flow(xyflow 로고), Rive, Claude 로고 |
 | [Devicon](https://github.com/devicons/devicon) | © 2015 konpa, MIT | Playwright·Zustand 로고 |
 | [React Native](https://reactnative.dev/) 로고 + 글자 "React Native"(Inter Bold) | 로고 © Meta Platforms, Inc.(reactnative.dev), 글자는 [Inter](https://github.com/rsms/inter)(SIL OFL 1.1)를 윤곽선으로 바꿈 | React Native |
-| [Lobe Icons](https://github.com/lobehub/lobe-icons) | © 2023 LobeHub, MIT | Codex(OpenAI 로고), Grok 로고 |
+| [Lobe Icons](https://github.com/lobehub/lobe-icons) | © 2023 LobeHub, MIT | Codex 로고, Grok 로고 |
 | axe 공식 로고([Deque 블로그](https://www.deque.com/blog/deque-unifies-accessibility-software-under-axe/) `axe-rebrand-1.png`, 래스터에서 배경만 제거) | © Deque Systems. 상표는 Deque Systems의 것이며 기술 표기 목적으로만 사용 | axe |
 | [Zero](https://zero.rocicorp.dev/images/logo.svg) 로고 | © Rocicorp. 상표는 각 소유자(Deque Systems, Rocicorp)의 것이며 기술 표기 목적으로만 사용 | Zero |
 | [Valtio](https://github.com/pmndrs/valtio) 로고(`logo.svg`) | © Poimandres(pmndrs). 상표는 각 소유자의 것이며 기술 표기 목적으로만 사용 | Valtio |
@@ -90,6 +90,12 @@
 | [StyleX](https://github.com/facebook/stylex) 로고(`packages/docs/public/favicon.svg`) | © Meta Platforms, Inc. and affiliates, MIT | StyleX |
 | [Motion](https://motion.dev/) 로고(사이트 [`favicon.svg`](https://motion.dev/favicon.svg)의 글자 모양) | © Motion B.V. 상표는 Motion의 것이며 기술 표기 목적으로만 사용 | Motion |
 | [Vitest](https://github.com/vitest-dev/vitest) 로고(사이트 [vitest.dev](https://vitest.dev/)의 [`logo-without-border.svg`](https://vitest.dev/logo-without-border.svg), 번개 모양만) | © 2021-Present VoidZero Inc. and Vitest contributors, MIT | Vitest |
+| [Angular](https://angular.dev/) 로고([`angular-logo-light.svg`](https://github.com/angular/angular/blob/main/adev/src/assets/images/home/angular-logo-light.svg)) | © 2010-2026 Google LLC, MIT. 상표는 Google의 것이며 기술 표기 목적으로만 사용 | Angular |
+| [Netlify](https://www.netlify.com/) 로고([`favicon/v2/icon.svg`](https://www.netlify.com/favicon/v2/icon.svg), 어두운 바탕에 맞춰 흰색으로 칠함) | © Netlify. 상표는 Netlify의 것이며 기술 표기 목적으로만 사용 | Netlify |
+| [Vite](https://github.com/vitejs/vite) 로고([`logo-without-border.svg`](https://vite.dev/logo-without-border.svg), 번개 모양만) | © 2019-present VoidZero Inc. and Vite contributors, MIT | Vite |
+| [Dart](https://dart.dev/) 로고([`dart-192.svg`](https://dart.dev/assets/img/logo/dart-192.svg)) | © Google LLC. 상표는 Google의 것이며 기술 표기 목적으로만 사용 | Dart |
+| [CSS](https://github.com/CSS-Next/logo.css) 공식 로고(`css.svg`) | CSS-Next 커뮤니티 그룹(디자인 Javi Aguilar), CC0 1.0 | CSS |
+| [Nx](https://nx.dev/brands) 로고([`favicon.svg`](https://nx.dev/favicon/favicon.svg), 어두운 바탕에 맞춰 흰색으로 칠함) | © Nrwl. 상표는 Nrwl의 것이며 기술 표기 목적으로만 사용 | Nx |
 
 프로젝트 표의 아이콘(`docs/images/projects`)은 각 프로젝트의 홈 화면 아이콘을 줄인 것입니다. 바깥 자료로 만든 아이콘은 아래와 같고, 나머지(cERS, EverSync, GAON, KAO, LuminousKR, Original_Universe, SoG, swordNblade, TheCrimsonArc, ZERO)는 직접 그렸습니다. 이 프로필 저장소(ryushin01)의 아이콘은 RAON-Monorepo의 왕관 아이콘을 줄인 것입니다.
 
