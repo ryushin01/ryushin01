@@ -5,6 +5,18 @@
 🔗 [포트폴리오](https://www.ryushin0.co.kr/) · [리멤버](https://connect.rememberapp.co.kr/profile/3115807)
 <br></br>
 <br></br>
+## 관심사
+
+* **구조:** Feature-Sliced Design
+* **웹 표준과 접근성:** HTML Living Standard, WAI-ARIA, KWCAG 2.2
+* **렌더링과 프레임워크:** SSR/SSG 및 하이브리드 렌더링(Next.js, React, TypeScript)
+* **상태와 데이터 흐름:** 서버 상태 캐싱·동기화(TanStack Query), 클라이언트 상태 관리(Zustand, Redux Toolkit)
+* **인터랙션과 그래픽스:** 모션·타임라인 애니메이션(GSAP, Motion), 3D 웹·셰이더(Three.js, React Three Fiber, WebGL)
+* **검증:** 단위 테스트, 스토리 테스트, 프로덕션 빌드 기준 E2E, 코드 단계 접근성 린트
+* **운영 품질:** 번들 크기·Lighthouse 점수 예산(size-limit, Lighthouse CI), 실사용자 오류·성능 모니터링(Sentry, web-vitals)
+* **개발 환경과 자동화:** 모노레포·빌드 최적화(Vite, Turborepo), 코드 품질·배포 파이프라인(ESLint, Prettier, GitHub Actions)
+<br></br>
+<br></br>
 ## 기술 스택
 
 ![HTML, CSS, JavaScript, TypeScript, Dart, React, Next.js, Vue.js, Nuxt, Quasar, Svelte, SolidJS, Angular, React Native, Expo, Electron, Flutter, React Router, Supabase, RxJS, TanStack Query, tRPC, Apollo GraphQL, SWR, React Hook Form, Axios, Socket.IO, Zero, Redux, Redux Saga, Zustand, Jotai, MobX, Valtio, Pinia, Zod, Lodash, date-fns, RSS, Stripe, Tailwind CSS, UnoCSS, Sass, styled-components, Emotion, vanilla-extract, StyleX, Panda CSS, Bulma, shadcn/ui, Radix UI, Chakra UI, Ant Design, ECharts, D3, MapLibre GL, three.js, Babylon.js, React Flow, Swiper, GSAP, Motion, Rive, WebGL, Vitest, Jest, Testing Library, Playwright, Cypress, MSW, axe, Storybook, Histoire, ESLint, Prettier, Biome, Stylelint, Sentry, Lighthouse, Vite, PostCSS, Babel, PWA, Webpack, Nx, Turborepo, npm, pnpm, Yarn, Bun, Git, GitHub Actions, Vercel, Netlify, Cloudflare, Cloudflare Pages, TensorFlow, Claude, Codex, Grok](docs/images/tech-stack.svg)
@@ -22,14 +34,6 @@
 | 빌드·도구 | Vite, Lightning CSS, PostCSS, Babel, Angular CLI, Service Worker(PWA, Web Push), Web Worker, Compression Streams API, Web Locks API, Turbopack, Webpack, React Compiler, sharp, glTF Transform(meshopt), exifr, image-size, ThumbHash, subset-font(HarfBuzz), fontTools, Nx, Turborepo, npm, pnpm, Yarn, Bun, EAS Build, Git, GitHub Actions, GitHub Pages, Vercel, Netlify, Cloudflare Workers, Cloudflare Pages |
 | 협업·AI | Jira, Confluence, CodeRabbit, TensorFlow.js, Claude Code, Codex, Grok, Claude API, AI SDK |
 
-<br></br>
-## 관심사
-
-- **웹 표준과 접근성:** HTML Living Standard, WAI-ARIA, KWCAG 2.2
-- **검증:** 단위 테스트, 스토리 테스트, 프로덕션 빌드 기준 E2E, 코드 단계 접근성 린트
-- **운영 품질:** 번들 크기·Lighthouse 점수 예산(size-limit, Lighthouse CI), 실사용자 오류·성능 모니터링(Sentry, web-vitals)
-- **구조:** Feature-Sliced Design
-<br></br>
 <br></br>
 ## 프로젝트
 
