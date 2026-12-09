@@ -45,7 +45,7 @@ test("SVG에 스크립트·외부 폰트·외부 이미지가 없음", () => {
 });
 
 // 기술 표(구분·기술)
-const tableSection = readme.split("## 기술 스택")[1].split("## 관심사")[0];
+const tableSection = readme.split("## 기술 스택")[1].split("## 프로젝트")[0];
 const rows = tableSection
   .split("\n")
   .filter((l) => /^\| (?!구분|---)/.test(l))
