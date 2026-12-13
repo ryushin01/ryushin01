@@ -1,0 +1,14 @@
+// 프로필 버전 갱신 크론 Worker 설정입니다. 공개 주소 없이 예약 실행만 합니다.
+{
+  "name": "profile-versions-cron",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  // 외부에서 부를 일이 없어 workers.dev 주소를 끕니다.
+  "workers_dev": false,
+  "preview_urls": false,
+  "triggers": {
+    // GitHub 예약이 몰리는 정각·30분을 피해 매시 17분·47분(30분 간격)에 실행합니다.
+    "crons": ["17,47 * * * *"]
+  },
+  "observability": { "enabled": true }
+}
