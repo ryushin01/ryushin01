@@ -60,7 +60,7 @@ const ALIAS = {
   Cloudflare: "Cloudflare Workers",
   Claude: "Claude Code",
   "Socket.IO": "Socket.IO Client",
-  "three.js": "Three.js",
+  "Three.js": "Three.js",
   "Redux Saga": "redux-saga",
   TensorFlow: "TensorFlow.js",
 };
