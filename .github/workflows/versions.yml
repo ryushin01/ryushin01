@@ -4,7 +4,8 @@ name: 프로젝트 버전
 
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    # 정각·30분은 GitHub 예약이 몰려 실행이 빠지므로 17분·47분에 돕니다(주기는 30분 그대로).
+    - cron: "17,47 * * * *"
   push:
     branches: [main]
     paths: [README.md]
