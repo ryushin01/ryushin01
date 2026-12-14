@@ -67,7 +67,7 @@ scripts/tech-stack.test.mjs  기술 스택 그림·README·출처 대조 검사(
 - **흐름: GitHub Flow.** `main`에 직접 커밋·푸시하지 않습니다(예외: `versions.yml` 워크플로(작성자 ryushin01)의 `docs: 프로젝트 버전 갱신`). 최신 `main`에서 브랜치를 만들어 PR로만 병합합니다. 표준과 다른 점: 최근 사람 커밋 일부(예: `docs: 출처 표에서 Ark 로고 줄 빼기`)가 PR 없이 main에 올라갔습니다. 앞으로는 PR로 올립니다.
 - **브랜치 이름:** `docs/…`가 대부분입니다(예: `docs/terranova-1.5.0`, `docs/avocado-logo`). 스크립트·워크플로는 `chore/…`, 그 밖에 `feat/…`, `fix/…`, `refactor/…`, `test/…`, `release/…`.
 - **커밋 메시지: Conventional Commits.** `<타입>: <한국어 요약>`. 실제 예: `docs: TerraNova 1.5.0 소개 갱신 (#157)`, `docs: ryushin01 아이콘을 흰 바탕 ZERO 로고로 교체 (#159)`. 다른 저장소의 버전을 소개할 때는 요약 안에 그 버전을 씁니다.
-- **기여자는 ryushin01만 남깁니다(2026-11-21 사용자 결정).** 커밋 작성자는 늘 `ryushin0 <141554987+ryushin01@users.noreply.github.com>`입니다. 이 저장소는 백엔드 코드가 없으므로 `Co-Authored-By` 줄을 넣지 않습니다(백엔드 저장소만 `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`). PR 본문 끝에는 `🤖 Generated with [Claude Code](https://claude.com/claude-code)`를 적습니다.
+- **기여자는 ryushin01만 남깁니다(2026-11-21 사용자 결정).** 커밋 작성자는 늘 `ryushin0 <141554987+ryushin01@users.noreply.github.com>`입니다. 이 저장소는 백엔드 코드가 없으므로 `Co-Authored-By` 줄을 넣지 않습니다(백엔드 저장소만 `Co-Authored-By: <실제로 작업한 모델> <noreply@anthropic.com>`(모델 이름은 고정하지 않고 그 커밋을 만든 모델로 적음, 예: `Claude Fable 5.2`)). PR 본문 끝에는 `🤖 Generated with [Claude Code](https://claude.com/claude-code)`를 적습니다.
   - GitHub Actions가 커밋하는 워크플로는 작성자를 ryushin01로 설정합니다(`github-actions[bot]` 금지): `versions.yml`의 `git config user.name/user.email`.
   - Dependabot PR은 그대로 병합하지 않고, 같은 변경을 ryushin01 커밋으로 다시 만들어 PR로 병합합니다.
 - **버전·변경 기록:** 이 저장소는 버전·`CHANGELOG.md`·릴리스가 없습니다(Semantic Versioning·Keep a Changelog 대상 아님).
