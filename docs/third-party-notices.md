@@ -421,7 +421,7 @@ SOFTWARE.
 
 ## StyleX
 
-원본: https://github.com/facebook/stylex · 쓴 곳: 기술 스택 그림의 StyleX 로고
+원본: https://github.com/meta/stylex · 쓴 곳: 기술 스택 그림의 StyleX 로고
 
 ```text
 MIT License
