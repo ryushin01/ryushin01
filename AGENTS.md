@@ -14,9 +14,13 @@ README.md                    프로필 본문
 docs/images/tech-stack.svg   기술 스택 그림
 docs/images/projects/*.png   프로젝트 표 아이콘(저장소 이름과 같은 파일 이름)
 docs/third-party-notices.md  서드파티 고지(MIT·Apache 2.0 등 전문)
+docs/ARCHITECTURE.md         구성 요소와 버전 갱신 흐름(시퀀스 다이어그램)
+docs/DEVELOPMENT.md          표·그림 고치는 법, 스크립트 로컬 실행
+docs/RUNBOOK.md              정상 상태 확인, 문제 대응, 되돌리기
 scripts/versions.mjs         프로젝트 표의 버전 자동 갱신
 scripts/tech-stack.test.mjs  기술 스택 그림·README·출처 대조 검사(node --test)
 .github/workflows/versions.yml
+workers/versions-cron/       versions.yml을 매시 17분·47분에 깨우는 Cloudflare 크론 Worker
 ```
 
 - `package.json`·패키지 매니저·린트·테스트 도구는 없습니다.
@@ -32,7 +36,7 @@ scripts/tech-stack.test.mjs  기술 스택 그림·README·출처 대조 검사(
   - README 표가 깨지지 않는지(줄마다 `| 번호 | 프로젝트 | 내용 | 기술 | 확인 |` 5칸 유지, 브랜치의 README를 GitHub에서 열어 확인).
   - 기술 스택 그림을 고쳤으면 아래 5절의 세 곳(그림 순서, 대체 텍스트, 출처 표)이 서로 맞는지. `node --test scripts/`가 개수·순서·출처 합계를 검사합니다(아이콘 수를 바꾸면 `scripts/tech-stack.test.mjs`의 `EXPECTED`도 고칩니다).
   - 링크(데모·저장소·출처)가 200인지.
-- `versions.yml`: 30분마다, `README.md`가 main에 푸시될 때, 손으로 실행할 때 돌아 바뀐 버전만 `docs: 프로젝트 버전 갱신`으로 main에 커밋합니다(작성자는 ryushin01로 설정).
+- `versions.yml`: 30분마다(GitHub 예약이 2026-11-28부터 제때 돌지 않아 `workers/versions-cron` 크론 Worker가 매시 17분·47분에 `workflow_dispatch`로 깨움), `README.md`가 main에 푸시될 때, 손으로 실행할 때 돌아 바뀐 버전만 `docs: 프로젝트 버전 갱신`으로 main에 커밋합니다(작성자는 ryushin01로 설정).
 
 ## 5. 내용 규칙
 
@@ -82,7 +86,7 @@ scripts/tech-stack.test.mjs  기술 스택 그림·README·출처 대조 검사(
 
 ## 8. 보안·주의사항
 
-- 비밀값·토큰을 커밋하지 않습니다. 워크플로는 `secrets.GITHUB_TOKEN`만 씁니다.
+- 비밀값·토큰을 커밋하지 않습니다. 워크플로는 `secrets.GITHUB_TOKEN`만 쓰고, 크론 Worker 토큰은 Worker 비밀값(`wrangler secret put GITHUB_TOKEN`)으로만 둡니다. wrangler 로컬 캐시(`.wrangler/`)는 `.gitignore`로 커밋하지 않습니다.
 - `versions.mjs`는 저장소를 읽지 못하면 그 줄을 고치지 않고 경고만 남깁니다(이전 버전을 지우지 않음). 이 동작을 유지합니다.
 - 개인 연락처·링크(포트폴리오, 리멤버)는 사용자가 바꾸라고 할 때만 고칩니다.
 - 워크플로 실행·병합 상태는 명령 결과(`gh run list -w versions.yml`, `gh pr view`)로 확인한 것만 말합니다.
