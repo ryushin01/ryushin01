@@ -1,0 +1,3 @@
+# 로컬 도구 캐시(wrangler 계정 정보 등)와 macOS 파일
+.wrangler/
+.DS_Store

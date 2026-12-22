@@ -1,6 +1,6 @@
 # 개발 가이드
 
-GitHub 프로필 첫 화면에 보이는 README 저장소입니다. 빌드할 코드가 없고, 버전도 매기지 않습니다(그래서 `CHANGELOG.md`와 릴리스가 없습니다).
+GitHub 프로필 첫 화면에 보이는 README 저장소입니다. 빌드할 코드가 없고, 버전도 매기지 않습니다(그래서 `CHANGELOG.md`·`ROADMAP.md`와 릴리스가 없고, 화면 디자인은 GitHub가 정하므로 디자인 시스템 문서도 없습니다. 기술 스택 그림 규칙은 `AGENTS.md` 5절).
 
 ## 파일
 
@@ -13,6 +13,8 @@ GitHub 프로필 첫 화면에 보이는 README 저장소입니다. 빌드할 �
 | `scripts/tech-stack.test.mjs` | 기술 스택 그림·README 표·출처의 개수와 순서를 맞춰 보는 검사(`node --test scripts/`) |
 | `scripts/versions.mjs` | 프로젝트 표의 버전 `(v1.2.3)`을 각 저장소에서 읽어 고치는 스크립트 |
 | `.github/workflows/versions.yml` | 위 스크립트를 30분마다, README가 바뀔 때, 손으로 실행할 때 돌림 |
+| `workers/versions-cron/` | GitHub 예약 대신 매시 17분·47분에 위 워크플로를 깨우는 Cloudflare 크론 Worker(배포·토큰은 그 폴더 README) |
+| `docs/ARCHITECTURE.md`·`docs/RUNBOOK.md` | 구성·버전 갱신 흐름(시퀀스 다이어그램)과 운영 확인·문제 대응 |
 
 ## 프로젝트 표 고치기
 
