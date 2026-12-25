@@ -24,7 +24,7 @@ GitHub 프로필 첫 화면(https://github.com/ryushin01)에 보이는 README �
 3. 최신 GitHub 릴리스의 태그
 4. 가장 높은 정식 버전 태그(`-rc` 같은 시험판 제외)
 
-저장소를 읽지 못하면 그 줄은 고치지 않고 경고만 남깁니다(이전 버전을 지우지 않음).
+저장소를 읽지 못하면 그 줄은 고치지 않습니다(이전 버전을 지우지 않음). 한도(429·403)·서버·네트워크 오류는 두 번까지 다시 읽고, 끝내 읽지 못한 저장소가 있으면 읽은 줄은 커밋한 뒤 워크플로가 실패로 끝나며 목록을 실행 요약에 적습니다(2026-12-25).
 
 ## 실행 경로
 
@@ -46,7 +46,7 @@ sequenceDiagram
     WF->>Script: node scripts/versions.mjs (GITHUB_TOKEN)
     loop 표의 저장소마다
         Script->>Repos: FIXED → package.json → 최신 릴리스 → 정식 태그
-        Repos-->>Script: 버전(못 읽으면 경고만)
+        Repos-->>Script: 버전(못 읽으면 그 줄은 그대로, 끝에 실패)
     end
     Script-->>WF: README.md의 (vX.Y.Z) 갱신
     alt 바뀐 버전이 있음

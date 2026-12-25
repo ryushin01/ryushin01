@@ -27,6 +27,7 @@ jobs:
         with:
           node-version: 22
       - name: 버전 읽어 표 고치기
+        id: versions
         run: node scripts/versions.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -41,3 +42,9 @@ jobs:
           git commit -m "docs: 프로젝트 버전 갱신" README.md
           git pull --rebase
           git push
+      # 읽은 줄은 위에서 커밋하고, 읽지 못한 저장소가 있으면 초록으로 끝나지 않게 함(목록은 실행 요약)
+      - name: 읽지 못한 저장소가 있으면 실패
+        if: steps.versions.outputs.failed != '0'
+        run: |
+          echo "::error::버전을 읽지 못한 저장소 ${{ steps.versions.outputs.failed }}개(실행 요약 참고)"
+          exit 1
