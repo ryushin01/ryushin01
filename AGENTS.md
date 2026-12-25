@@ -87,7 +87,7 @@ workers/versions-cron/       versions.yml을 매시 17분·47분에 깨우는 Cl
 ## 8. 보안·주의사항
 
 - 비밀값·토큰을 커밋하지 않습니다. 워크플로는 `secrets.GITHUB_TOKEN`만 쓰고, 크론 Worker 토큰은 Worker 비밀값(`wrangler secret put GITHUB_TOKEN`)으로만 둡니다. wrangler 로컬 캐시(`.wrangler/`)는 `.gitignore`로 커밋하지 않습니다.
-- `versions.mjs`는 저장소를 읽지 못하면 그 줄을 고치지 않고 경고만 남깁니다(이전 버전을 지우지 않음). 이 동작을 유지합니다.
+- `versions.mjs`는 저장소를 읽지 못하면 그 줄을 고치지 않습니다(이전 버전을 지우지 않음). 이 동작을 유지합니다. 한도(429·403)·서버·네트워크 오류는 두 번까지 다시 읽고, 끝내 읽지 못한 저장소가 있으면 읽은 줄은 커밋한 뒤 워크플로가 실패로 끝나며 목록을 실행 요약에 적습니다(2026-12-25).
 - 개인 연락처·링크(포트폴리오, 리멤버)는 사용자가 바꾸라고 할 때만 고칩니다.
 - 워크플로 실행·병합 상태는 명령 결과(`gh run list -w versions.yml`, `gh pr view`)로 확인한 것만 말합니다.
 - 먼저 묻기: `versions.mjs`·`versions.yml`의 동작(읽는 순서, `FIXED`, 실행 주기) 변경, 기술 스택 그림의 배치·모양 변경.
