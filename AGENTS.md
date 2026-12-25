@@ -64,7 +64,7 @@ workers/versions-cron/       versions.yml을 매시 17분·47분에 깨우는 Cl
 - 바깥 자료로 만든 아이콘은 README `## 출처`의 표(자료 · 저작자·라이선스 · 쓴 곳)에 적고, 직접 그린 프로젝트 아이콘은 표 위 문단의 "직접 그렸습니다" 목록에 넣습니다.
 - MIT·Apache 2.0처럼 저작권 표시와 허가 문구를 함께 실어야 하는 라이선스는 `docs/third-party-notices.md`에 전문을 그대로 옮깁니다. CC BY·Flaticon처럼 출처 표기 조건이 있는 자료는 저작자와 라이선스 링크를 표에 적습니다. 로고의 상표권은 각 소유자에게 있다는 문장을 유지합니다.
 - 저작권이 불분명한 이미지는 쓰지 않습니다.
-- 보관함 참고 문서: `~/Documents/Obsidian Vault/ryushin01 기술 스택 아이콘.md`.
+- 보관함 참고 문서: `~/Documents/Obsidian Vault/02_Areas/포트폴리오 운영/ryushin01 기술 스택 아이콘.md`.
 
 ## 6. Git·PR
 
