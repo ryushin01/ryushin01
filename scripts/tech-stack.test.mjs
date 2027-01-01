@@ -80,7 +80,7 @@ test("기술 표의 순서와 그림 순서가 일치", () => {
 });
 
 test("그림에서 뺀 기술이 기술 표에 남아 있지 않음", () => {
-  for (const name of ["GitHub", "PostgreSQL", "Neon(PostgreSQL)", "Docker", "npm", "Bulma"]) {
+  for (const name of ["GitHub", "PostgreSQL", "Neon(PostgreSQL)", "Docker", "npm", "Bulma", "Yarn"]) {
     assert.ok(!tableItems.includes(name), `${name}이 기술 표에 있음`);
   }
 });
